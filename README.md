@@ -1,4 +1,4 @@
-# HINTS - Het Raadspel
+# CODEWOORD - Het Raadspel
 
 Een interactief klassenspel voor op het grootscherm. Twee teams spelen tegen elkaar: een speler zit met de rug naar het scherm, de klas ziet het woord. De speler stelt ja/nee-vragen en probeert het woord te raden voordat de tijd op is.
 

@@ -300,7 +300,7 @@
             : teams[1].score > teams[0].score ? teams[1].name : null;
 
         const txt = [
-            'HINTS - Spelresultaten',
+            'CODEWOORD - Spelresultaten',
             `Datum: ${date} ${time}`,
             `Rondes: ${totalRounds}`,
             '',
@@ -313,7 +313,7 @@
 
         const a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain' }));
-        a.download = `hints-scores-${date.replaceAll('/', '-')}.txt`;
+        a.download = `codewoord-scores-${date.replaceAll('/', '-')}.txt`;
         a.click();
         URL.revokeObjectURL(a.href);
     }
