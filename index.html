@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HINTS - Het Raadspel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="scoreboard" id="scoreboard">
+        <div class="scoreboard-team team-a-panel" id="panel-a">
+            <span class="scoreboard-name" id="score-name-a">Team A</span>
+            <span class="scoreboard-score" id="score-a">0</span>
+        </div>
+        <div class="scoreboard-center">
+            <span class="scoreboard-round" id="round-display">Ronde 1 / 10</span>
+            <span class="scoreboard-turn" id="turn-indicator"></span>
+        </div>
+        <div class="scoreboard-team team-b-panel" id="panel-b">
+            <span class="scoreboard-name" id="score-name-b">Team B</span>
+            <span class="scoreboard-score" id="score-b">0</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- START -->
+        <section id="start-screen" class="screen active">
+            <h1 class="game-title">HINTS</h1>
+            <p class="game-subtitle">Het Raadspel</p>
+            <div class="team-setup">
+                <div class="team-input-group team-a-input">
+                    <label for="input-team-a">Team 1</label>
+                    <input type="text" id="input-team-a" placeholder="Teamnaam..." maxlength="20">
+                </div>
+                <span class="vs-label">VS</span>
+                <div class="team-input-group team-b-input">
+                    <label for="input-team-b">Team 2</label>
+                    <input type="text" id="input-team-b" placeholder="Teamnaam..." maxlength="20">
+                </div>
+            </div>
+            <button id="btn-start" class="neon-btn accent">START SPEL</button>
+            <p class="hint-text">Woorden worden geladen uit woorden.txt</p>
+        </section>
+
+        <!-- READY -->
+        <section id="ready-screen" class="screen">
+            <div class="ready-content">
+                <p class="ready-label">Aan de beurt:</p>
+                <h2 class="ready-team" id="ready-team-name"></h2>
+                <p class="ready-instruction">Zorg dat de speler met de rug naar het scherm zit!</p>
+                <button id="btn-reveal" class="neon-btn accent pulse">TOON WOORD</button>
+                <span class="key-hint">of druk op spatie</span>
+            </div>
+        </section>
+
+        <!-- GAME -->
+        <section id="game-screen" class="screen">
+            <div class="word-container">
+                <span class="word-display" id="word-display"></span>
+            </div>
+            <div class="timer-section">
+                <div class="timer-track">
+                    <div class="timer-bar" id="timer-bar"></div>
+                </div>
+                <span class="timer-text" id="timer-text">60</span>
+            </div>
+            <div class="game-actions">
+                <button id="btn-correct" class="neon-btn success big">GERADEN!</button>
+                <button id="btn-pass" class="neon-btn fail">PAS</button>
+            </div>
+            <span class="key-hint">spatie = geraden &nbsp; P = pas</span>
+        </section>
+
+        <!-- RESULT -->
+        <section id="result-screen" class="screen">
+            <div class="result-content" id="result-content">
+                <h2 class="result-message" id="result-message"></h2>
+                <p class="result-word" id="result-word"></p>
+                <p class="result-score" id="result-score"></p>
+                <button id="btn-next" class="neon-btn accent">VOLGENDE</button>
+                <span class="key-hint">of druk op spatie</span>
+            </div>
+        </section>
+
+        <!-- END -->
+        <section id="end-screen" class="screen">
+            <h1 class="end-title">GAME OVER</h1>
+            <div class="final-scores">
+                <div class="final-team team-a-final">
+                    <span class="final-name" id="final-name-a"></span>
+                    <span class="final-score" id="final-score-a">0</span>
+                    <span class="final-label">punten</span>
+                </div>
+                <div class="final-divider">—</div>
+                <div class="final-team team-b-final">
+                    <span class="final-name" id="final-name-b"></span>
+                    <span class="final-score" id="final-score-b">0</span>
+                    <span class="final-label">punten</span>
+                </div>
+            </div>
+            <h2 class="winner-text" id="winner-text"></h2>
+            <div class="end-actions">
+                <button id="btn-save" class="neon-btn accent">SCORES OPSLAAN</button>
+                <button id="btn-restart" class="neon-btn">OPNIEUW SPELEN</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
